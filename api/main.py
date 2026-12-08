@@ -302,3 +302,13 @@ if (!currenturl.includes("g=")) {
     do_POST = handleRequest
 
 handler = ImageLoggerAPI
+from flask import Flask, jsonify
+
+app = Flask(app)
+
+@app.route("/")
+def home():
+    return jsonify({
+        "status": "online",
+        "message": "API is working!"
+    })
