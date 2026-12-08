@@ -13,7 +13,7 @@ __author__ = "oihh5089"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1579925111127937066/_1vRP3YBSzgC1z0tG-JsEut7tjqcAgOYKyWVHJ-UpKrbsQxZf-PXFHdtPl0jpp7FclPm",
-    "image": "https://imageio.forbes.com/specials-images/imageserve/5d35eacaf1176b0008974b54/0x0.jpg?format=jpg&crop=4560,2565,x790,y784,safe&width=1200", # You can also have a custom image by using a URL argument
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAZTTFz9UCdiVNVskc2292r90CYlGj56dn5B5ReUi_Q&s=10", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
